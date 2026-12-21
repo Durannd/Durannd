@@ -27,7 +27,7 @@ Sou **Software Engineer** na **[Capital15](https://capital15.com.br)**, securiti
 
 É software financeiro, e isso muda a régua. O que envolve dinheiro precisa ser **determinístico, testável e auditável**, então a IA entra como componente controlado: lê documentos, extrai e redige, sempre com validação automática e revisão humana onde a decisão importa.
 
-Também sou criador do **[Griô](https://grio.ricaeldurand.com)**, plataforma educacional adaptativa em operação com estudantes reais.
+Também sou criador do **[Griô](https://edugrio.com)**, plataforma educacional adaptativa em operação com estudantes reais.
 
 | Hoje | Construindo | Decido com base em |
 | :--- | :--- | :--- |
@@ -111,7 +111,7 @@ Formei 40 alunos em algoritmos e estruturas de dados, contribuindo para **+280% 
 | Projeto | O que construí | Stack principal |
 | :--- | :--- | :--- |
 | **[Capital15 ↗](https://capital15.com.br)** <sub>código privado</sub> | Plataforma SaaS multi-tenant para o mercado de crédito. Software financeiro: determinístico onde importa, auditável por padrão, IA como componente controlado. | Node.js · TypeScript · Fastify · PostgreSQL · Cloud Run · GCP |
-| **[Griô ↗](https://grio.ricaeldurand.com)** | Educação adaptativa com IA, grafo de conhecimento e progressão controlada pelo backend. Produto autoral em operação. | FastAPI · SvelteKit · PostgreSQL · Neo4j · Redis · Gemini · GCP |
+| **[Griô ↗](https://edugrio.com)** | Educação adaptativa com IA, grafo de conhecimento e progressão controlada pelo backend. Produto autoral em operação. | FastAPI · SvelteKit · PostgreSQL · Neo4j · Redis · Gemini · GCP |
 | **[Ágora ↗](https://agora-mkt-ai.lovable.app/)** | Inteligência de marketing multiagente. **2º lugar** no Hackathon New Hack + Growthway.vc. | n8n · Gemini · RAG · React · TypeScript · PostgreSQL |
 | **[Exami ↗](https://chat.exami.com.br)** | Plataforma full-stack com painel administrativo, MFA, integrações geográficas e deploy containerizado. | Node.js · TypeScript · React · PostgreSQL · Docker · Cloud Run |
 
@@ -172,7 +172,7 @@ I’m a **Software Engineer at [Capital15](https://capital15.com.br)**, a digita
 
 It’s financial software, and that changes the yardstick. Anything touching money has to be **deterministic, testable, and auditable**, so AI participates as a controlled component: it reads documents, extracts, and drafts, always with automated validation and human review where the decision matters.
 
-I’m also the creator of **[Griô](https://grio.ricaeldurand.com)**, an adaptive learning platform serving real students.
+I’m also the creator of **[Griô](https://edugrio.com)**, an adaptive learning platform serving real students.
 
 ## Experience
 
@@ -185,7 +185,7 @@ I’m also the creator of **[Griô](https://grio.ricaeldurand.com)**, an adaptiv
 ## Featured projects
 
 - **[Capital15 — Multi-tenant SaaS platform for the credit market](https://capital15.com.br)** — private codebase.
-- **[Griô — Adaptive education with AI](https://grio.ricaeldurand.com)**
+- **[Griô — Adaptive education with AI](https://edugrio.com)**
 - **[Ágora — Multi-agent marketing intelligence](https://agora-mkt-ai.lovable.app/)** — 2nd place at the New Hack + Growthway.vc hackathon.
 - **[Exami — Full-stack geolocation platform](https://chat.exami.com.br)**
 - **[MovieFlix — Java/Spring Boot API](https://github.com/Durannd/MovieFlix)**
